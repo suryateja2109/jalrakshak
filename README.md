@@ -192,3 +192,4 @@ You can also use the interactive **Quick Demo Account Credentials** button trigg
 2. **AI Scan**: The AI engine runs on upload, analyzing keywords to rank severity and checking for duplicates.
 3. **Verify**: Log in as *another* citizen and tap **Confirm Active Leak** on the card or map popup to boost its verification count.
 4. **Resolve**: Log in as **Authority Admin**, select the issue, view AI coordinates diagnostics, choose status `"In Progress"` or `"Resolved"`, add Remarks, and apply the status update to record the timeline entry.
+# jalrakshak
