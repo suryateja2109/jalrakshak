@@ -194,3 +194,4 @@ You can also use the interactive **Quick Demo Account Credentials** button trigg
 4. **Resolve**: Log in as **Authority Admin**, select the issue, view AI coordinates diagnostics, choose status `"In Progress"` or `"Resolved"`, add Remarks, and apply the status update to record the timeline entry.
 # jalrakshak
 # jalrakshak
+# jalrakshak
